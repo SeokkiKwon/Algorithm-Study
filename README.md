@@ -59,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/seokki96/leetcode/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/seokki96/leetcode/tree/master/0238-product-of-array-except-self) |
 | [0733-flood-fill](https://github.com/seokki96/leetcode/tree/master/0733-flood-fill) |
+| [0739-daily-temperatures](https://github.com/SeokkiKwon/Algorithm-Study/tree/master/0739-daily-temperatures) |
 | [0792-binary-search](https://github.com/seokki96/leetcode/tree/master/0792-binary-search) |
 | [0948-sort-an-array](https://github.com/seokki96/leetcode/tree/master/0948-sort-an-array) |
 ## Binary Search
@@ -123,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/seokki96/leetcode/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/kwonseokki12/Algorithm/tree/master/0042-trapping-rain-water) |
 | [0316-remove-duplicate-letters](https://github.com/SeokkiKwon/Algorithm-Study/tree/master/0316-remove-duplicate-letters) |
+| [0739-daily-temperatures](https://github.com/SeokkiKwon/Algorithm-Study/tree/master/0739-daily-temperatures) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -182,6 +184,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0042-trapping-rain-water](https://github.com/kwonseokki12/Algorithm/tree/master/0042-trapping-rain-water) |
 | [0316-remove-duplicate-letters](https://github.com/SeokkiKwon/Algorithm-Study/tree/master/0316-remove-duplicate-letters) |
+| [0739-daily-temperatures](https://github.com/SeokkiKwon/Algorithm-Study/tree/master/0739-daily-temperatures) |
 ## Manacher
 |  |
 | ------- |
